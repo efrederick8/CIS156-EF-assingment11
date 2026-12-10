@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Queue</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+
+  <main class="container">
+    <h1> Study Queue</h1>
+
+    <p class="intro">
+      Keep track of school tasks. Your tasks are saved in this browser.
+    </p>
+
+    <form id="task-form">
+      <label for="task-input">Task name</label>
+      <input id="task-input" type="text" maxlength="80" required>
+
+      <label for="priority-input">Priority</label>
+      <select id="priority-input">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <button type="submit">Add task</button>
+    </form>
+
+    <div class="toolbar">
+      <label for="filter-select">Show</label>
+
+      <select id="filter-select">
+        <option value="All">All</option>
+        <option value="Active">Active</option>
+        <option value="Completed">Completed</option>
+      </select>
+
+      <button id="clear-data" class="secondary" type="button">
+        Clear My Data
+      </button>
+    </div>
+
+    <p id="message" role="status" aria-live="polite"></p>
+
+    <ul id="task-list"></ul>
+  </main>
+
+</body>
+</html>
